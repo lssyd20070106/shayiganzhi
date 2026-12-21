@@ -1,0 +1,1268 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f7f3">
+<title>房地产评估 · 考前刷题</title>
+<style>
+:root{color-scheme:light;--ink:#21362d;--muted:#829088;--green:#1f5c43;--deep:#183b2f;--line:#e5eae3;--paper:#fff;--bg:#f6f7f3;--mint:#eaf3e9;--red:#af584b;--redbg:#fbefeb;--shadow:0 16px 50px #233d2c0a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);font-size:14px;line-height:1.6}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:3px solid #afcdb4;outline-offset:3px}button:disabled{cursor:not-allowed;opacity:.45}svg{display:block;flex-shrink:0} .layout{max-width:1600px;margin:auto;display:grid;grid-template-columns:260px 1fr;min-height:100vh}.sidebar{background:#193c30;color:#dce8de;padding:35px 22px;display:flex;flex-direction:column;gap:35px}.brand{display:flex;gap:12px;align-items:center;padding:0 5px}.brand-logo{width:40px;height:40px;border-radius:13px;background:#d3e6c7;color:#24553c;display:grid;place-items:center;font-weight:800;font-size:19px}.brand strong{font-size:15px;color:#fff;display:block;letter-spacing:.04em}.brand small{font-size:10px;color:#9eb6a6;letter-spacing:.16em}.nav-label{color:#93ae9c;font-size:11px;letter-spacing:.12em;margin:0 12px 11px}.nav{display:grid;gap:5px}.nav button{border:0;background:none;border-radius:10px;color:#b9cfc1;text-align:left;padding:11px 13px;display:flex;align-items:center;gap:11px}.nav button:hover,.nav button.active{background:#305849;color:#fff}.nav button .count{margin-left:auto;font-size:11px;color:#abc1b0}.nav .icon{width:20px;text-align:center;font-size:16px}.sidebar-bottom{margin-top:auto;border-top:1px solid #ffffff18;padding:21px 10px 0;color:#a7beae;font-size:12px}.sidebar-bottom b{display:block;color:#e4efe5;font-size:13px;margin-bottom:5px}.main{min-width:0;padding:28px 4.8vw 60px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:15px;border-bottom:1px solid var(--line);padding-bottom:22px}.crumb{color:#91a097;font-size:12px}.crumb b{color:#496659;font-weight:600}.tagline{font-size:11px;color:#93a29a;letter-spacing:.04em}.content{max-width:1000px;margin:43px auto}.intro{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:29px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.18em;color:#78917e;margin-bottom:7px}.intro h1{font-family:Georgia,"Songti SC","SimSun",serif;font-size:32px;line-height:1.25;letter-spacing:.05em;margin:0 0 8px;color:#1e3a2d}.intro p{margin:0;color:#8a998f}.intro-note{font-size:12px;color:#89988e;text-align:right}.intro-note b{color:#335b46}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:24px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:17px 21px;box-shadow:var(--shadow)}.stat-top{display:flex;align-items:center;justify-content:space-between;color:#84968a;font-size:12px}.stat-icon{background:#edf5eb;color:#6e9475;border-radius:9px;width:30px;height:30px;display:grid;place-items:center;font-size:15px}.stat-value{margin-top:5px;font-size:25px;font-weight:700;line-height:1.2;color:#254d37}.stat-value small{font-size:12px;font-weight:400;color:#9aa89f;margin-left:4px}.workspace{background:white;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}.toolbar{padding:20px 25px;border-bottom:1px solid #edf0eb;display:flex;align-items:center;gap:13px;flex-wrap:wrap}.filter-label{font-size:12px;color:#8b9a90;margin-right:2px}.pills{display:flex;gap:5px;flex-wrap:wrap}.pill{border:0;background:transparent;color:#7c8d81;padding:6px 12px;border-radius:8px;font-size:12px}.pill:hover{background:#f1f5f0}.pill.active{background:#eaf3e9;color:#2b6042;font-weight:700}.tool-end{margin-left:auto;display:flex;gap:8px;align-items:center}.text-btn{background:none;border:1px solid #e7ede6;border-radius:8px;padding:7px 10px;color:#718477;font-size:12px}.text-btn:hover{background:#f7faf6}.progress-row{display:flex;align-items:center;gap:13px;padding:22px 30px 0;color:#90a096;font-size:12px}.progress-label{white-space:nowrap}.progress-label strong{color:#315e42}.progress-track{height:5px;border-radius:5px;background:#edf2ec;flex:1;overflow:hidden}.progress-fill{height:100%;background:#82b88b;border-radius:5px;transition:width .25s}.question-wrap{padding:26px 42px 30px}.question-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:15px}.badge{font-size:11px;letter-spacing:.04em;padding:4px 9px;background:#edf5ea;color:#628b65;border-radius:6px;font-weight:700}.source{font-size:11px;color:#a1ada4}.favorite{margin-left:auto;background:none;border:0;color:#a7b4a9;font-size:20px;line-height:1;padding:3px}.favorite.on{color:#d6a843}.question{font-size:20px;line-height:1.8;font-weight:650;letter-spacing:.01em;margin:0 0 23px;word-break:break-word}.hint{font-size:12px;color:#9ba99f;margin:-13px 0 18px}.options{display:grid;gap:10px}.option{width:100%;display:flex;gap:14px;align-items:flex-start;text-align:left;border:1px solid #e7ede7;border-radius:11px;background:#fff;padding:13px 15px;min-height:54px;transition:.16s}.option:not(:disabled):hover{border-color:#94b8a0;background:#f8fbf7}.option:disabled{opacity:1}.option-key{width:26px;height:26px;border:1px solid #dce6dd;color:#84998a;display:grid;place-items:center;border-radius:7px;flex:none;font-size:12px;font-weight:700}.option.selected{background:#f0f7ee;border-color:#95bea0}.option.selected .option-key{color:white;background:#4b8760;border-color:#4b8760}.option.correct{border-color:#91bb9a;background:#f0f8ef}.option.correct .option-key{background:#5c9970;border-color:#5c9970;color:white}.option.incorrect{border-color:#d8a198;background:#fcf4f1}.option.incorrect .option-key{background:#c17a6d;border-color:#c17a6d;color:white}.option-text{padding-top:2px;word-break:break-word;flex:1}.option-mark{color:#6c9b76;font-weight:700;padding-top:2px}.incorrect .option-mark{color:#bc7164}.result{margin-top:22px;padding:19px 20px;border:1px solid #e4eee1;background:#f7fbf5;border-radius:12px}.result.bad{border-color:#f2ded8;background:#fdf8f6}.result-title{font-weight:700;color:#3b7950;margin-bottom:5px}.result.bad .result-title{color:#ad6558}.answer-note{font-size:13px;color:#52685a;margin-bottom:12px}.explain-label{font-size:11px;color:#8a9d8d;font-weight:700;letter-spacing:.08em;margin-bottom:5px}.explain{white-space:pre-line;color:#5b6f62;font-size:13px;line-height:1.8}.actions{display:flex;gap:10px;align-items:center;margin-top:24px}.btn{border-radius:9px;padding:10px 18px;border:1px solid #e2eae2;background:#fff;color:#667e6c;font-weight:600}.btn:hover:not(:disabled){background:#f5f9f3}.btn.primary{background:#245d40;color:white;border-color:#245d40}.btn.primary:hover:not(:disabled){background:#194d34}.actions .spacer{flex:1}.empty{text-align:center;padding:70px 25px 75px;color:#87998c}.empty .empty-icon{margin:auto auto 12px;display:grid;place-items:center;width:52px;height:52px;border-radius:18px;background:#edf5ea;font-size:25px;color:#78a27f}.empty h2{font-size:17px;color:#355b40;margin:0 0 5px}.empty p{margin:0}.bottom-note{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:17px 4px;color:#a0aea2;font-size:11px}.bottom-note button{border:0;background:none;color:#96a79a;padding:0;text-decoration:underline}.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;background:#294d39;color:white;border-radius:9px;padding:9px 14px;font-size:12px;pointer-events:none;transition:.2s;z-index:5;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:850px){.layout{display:block}.sidebar{padding:17px 20px;gap:16px}.brand-logo{width:36px;height:36px}.brand small{display:none}.sidebar .nav-label,.sidebar-bottom{display:none}.nav{display:flex;gap:5px;overflow:auto}.nav button{white-space:nowrap;padding:7px 11px;font-size:12px}.nav button .count{margin-left:0}.main{padding:20px 20px 50px}.topbar{padding-bottom:14px}.content{margin-top:29px}.intro h1{font-size:27px}.question-wrap{padding:24px 25px 27px}}
+@media(max-width:540px){.main{padding:16px 13px 35px}.sidebar{padding:14px}.topbar{font-size:12px}.tagline{display:none}.content{margin-top:23px}.intro{display:block;margin-bottom:20px}.intro h1{font-size:25px}.intro-note{display:none}.stats{gap:7px;margin-bottom:14px}.stat{padding:13px 12px;border-radius:13px}.stat-value{font-size:21px}.stat-top{font-size:11px}.stat-icon{width:24px;height:24px;font-size:12px}.stat-value small{font-size:10px}.workspace{border-radius:15px}.toolbar{padding:14px;gap:8px}.filter-label{width:100%}.pill{padding:6px 9px}.tool-end{margin-left:auto}.question-wrap{padding:22px 18px 24px}.progress-row{padding:18px 18px 0}.question{font-size:17px;line-height:1.75;margin-bottom:19px}.option{padding:12px}.actions{flex-wrap:wrap}.btn{padding:9px 13px}.bottom-note{line-height:1.8}}
+</style>
+</head>
+<body>
+<div class="layout">
+ <aside class="sidebar">
+  <div class="brand"><div class="brand-logo">房</div><div><strong>房地产评估</strong><small>STUDY PRACTICE</small></div></div>
+  <div><p class="nav-label">我的练习</p><nav class="nav" aria-label="练习模式"><button data-mode="all" class="active"><span class="icon">◫</span>全部题目 <span class="count" id="nav-all">68</span></button><button data-mode="wrong"><span class="icon">◌</span>错题复习 <span class="count" id="nav-wrong">0</span></button><button data-mode="favorites"><span class="icon">☆</span>我的收藏 <span class="count" id="nav-favorites">0</span></button></nav></div>
+  <div class="sidebar-bottom"><b>一点一滴，稳稳掌握。</b>进度保存在当前浏览器中。</div>
+ </aside>
+ <main class="main">
+  <header class="topbar"><div class="crumb">期末复习 <span aria-hidden="true"> / </span> <b>房地产评估</b></div><div class="tagline">FOCUS ON PROGRESS, NOT PERFECTION</div></header>
+  <div class="content">
+   <section class="intro"><div><div class="eyebrow">REAL ESTATE APPRAISAL</div><h1>每天练一点，考试从容一点。</h1><p>把知识点拆成一道道小题，慢慢掌握。</p></div><div class="intro-note">你的专属复习空间<br><b>练习 · 记录 · 再巩固</b></div></section>
+   <section class="stats" aria-label="学习统计"><div class="stat"><div class="stat-top">题库总数 <span class="stat-icon">▤</span></div><div class="stat-value"><span id="total">68</span><small>道题</small></div></div><div class="stat"><div class="stat-top">已练习 <span class="stat-icon">✓</span></div><div class="stat-value"><span id="done">0</span><small>道题</small></div></div><div class="stat"><div class="stat-top">待巩固 <span class="stat-icon">↺</span></div><div class="stat-value"><span id="wrong">0</span><small>道错题</small></div></div></section>
+   <section class="workspace" aria-label="刷题区域">
+    <div class="toolbar"><span class="filter-label">题目类型</span><div class="pills" role="group" aria-label="筛选题型"><button class="pill active" data-type="all">全部</button><button class="pill" data-type="single">单选</button><button class="pill" data-type="multiple">多选</button><button class="pill" data-type="judge">判断</button></div><div class="tool-end"><button class="text-btn" id="shuffle">⇄ 随机顺序</button></div></div>
+    <div id="quiz"></div>
+   </section>
+   <div class="bottom-note"><span>答案依据课程资料；有争议的题已在解析中标注。</span><button id="reset">清除本机学习记录</button></div>
+  </div>
+ </main>
+</div>
+<div class="toast" role="status" aria-live="polite" id="toast"></div>
+<script id="question-data" type="application/json">[
+  {
+    "id": "single-1",
+    "type": "single",
+    "number": 1,
+    "question": "房地产估价是指对房地产的 ( ) 进行测算和判定的活动。",
+    "options": {
+      "A": "成交",
+      "B": "质量",
+      "C": "效用",
+      "D": "客观合理的价值"
+    },
+    "answer": [
+      "D"
+    ],
+    "answerNote": "D，客观合理的价值。",
+    "explanation": "估价针对特定时点的客观合理价值作专业判断，成交价、质量和效用都不能直接代替它。\n\n题目问的是评估工作的对象。一次成交价可能受亲属关系、急售或付款安排影响，因此需要对交易条件进行分析，不能把个案成交价直接认定为评估价值。",
+    "source": "《房地产7作业详情》 1-1 题。"
+  },
+  {
+    "id": "single-2",
+    "type": "single",
+    "number": 2,
+    "question": "2015 年 4 月 8 日发布的 ( ) ，是对 1999 版估价规范进行了修订和完善，使其更加适应现代房地产估价的 需要。",
+    "options": {
+      "A": "《城市房地产管理法》",
+      "B": "《中华人民共和国土地管理法》",
+      "C": "《房地产估价规范》",
+      "D": "《中华人民共和国行政许可法》"
+    },
+    "answer": [
+      "C"
+    ],
+    "answerNote": "C，《房地产估价规范》。",
+    "explanation": "题干所指是对 1999 版估价规范的修订；按本题 PDF 记忆。\n\n抓住题干的“1999 版估价规范修订”。法律、行政许可法与专业估价规范不是同一类文件；此题按所给课程资料的名称和年份作答。",
+    "source": "《房地产7作业详情》 1-2 题。"
+  },
+  {
+    "id": "single-3",
+    "type": "single",
+    "number": 3,
+    "question": "房地产估价人员必须了解房地产的供求状况以及影响房地产价格的各种因素，并且应该不断提高自己的估 价技能和丰富自己的估价经验，必须遵循严谨的 ( ) 。",
+    "options": {
+      "A": "估价程序",
+      "B": "价值时点",
+      "C": "估价目的",
+      "D": "估价作业日期"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，估价程序。",
+    "explanation": "估价要依次完成委托、资料收集、测算和报告等环节，所以应遵循估价程序。\n\n价值时点回答“评哪一天”，估价目的回答“为什么评”，作业日期是“何时完成工作”；只有估价程序是组织整项工作的步骤。",
+    "source": "《房地产7作业详情》 1-3 题。"
+  },
+  {
+    "id": "single-4",
+    "type": "single",
+    "number": 4,
+    "question": "下列哪项不是房地产估价的目的 ( ) 。",
+    "options": {
+      "A": "房地产转让与交易",
+      "B": "房地产抵押与典当",
+      "C": "房地产装修和使用",
+      "D": "征地与房屋拆迁补偿的需要"
+    },
+    "answer": [
+      "C"
+    ],
+    "answerNote": "C，房地产装修和使用。",
+    "explanation": "转让、抵押、征收补偿都需要价格依据；装修和日常使用本身不是本题所列的估价目的。\n\n买卖需要参考交易价格，抵押需要参考担保价值，征收需要补偿依据。日常装修使用本身不是题目所列估价目的；若装修另产生估价需求，应另看具体任务。",
+    "source": "《房地产7作业详情》 1-4 题。"
+  },
+  {
+    "id": "single-5",
+    "type": "single",
+    "number": 5,
+    "question": "按房地产的 ( ) 来分，房地产可分为居住房地产、商业房地产、工业房地产及特殊房地产的等。",
+    "options": {
+      "A": "收益性",
+      "B": "用途",
+      "C": "市场性",
+      "D": "地段"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，用途。",
+    "explanation": "居住、商业、工业描述的是房地产的使用功能，因此按用途分类。\n\n比较分类名称：居住、商业、工业指做什么用途；收益性回答能否产生收益，地段回答位置，均不是这一组分类的标准。",
+    "source": "《房地产6作业详情》 2-1 题；与《房地产3作业详情》6-2 重复。"
+  },
+  {
+    "id": "single-6",
+    "type": "single",
+    "number": 6,
+    "question": "房地产的价值注重 :( ) 。",
+    "options": {
+      "A": "实物",
+      "B": "权益",
+      "C": "区位",
+      "D": "实物、区位、权益"
+    },
+    "answer": [
+      "D"
+    ],
+    "answerNote": "D，实物、区位、权益。",
+    "explanation": "价值受房地产自身条件、所处位置及拥有的权利共同影响。\n\n实物如面积、结构和成新；区位如交通、配套；权益如产权、期限和使用限制。即使实物相同，位置和权益不同也可能造成价值差异。",
+    "source": "《房地产6作业详情》 2-2 题。"
+  },
+  {
+    "id": "single-7",
+    "type": "single",
+    "number": 7,
+    "question": "城市规划规定土地的用途可为商业、居住、办公、工业，根据最高最佳使用原则，该土地的用途为 ( ) 。",
+    "options": {
+      "A": "居住",
+      "B": "工业",
+      "C": "商业",
+      "D": "办公"
+    },
+    "answer": [
+      "C"
+    ],
+    "answerNote": "PDF 答 C；仅列规划允许用途，缺少收益与成本等条件，无法唯一判断最高最佳用途。",
+    "explanation": "最高最佳利用要同时考虑合法、技术可行和财务可行，并比较价值；仅有允许用途不能确定商业必然最优。\n\n解题必须逐一通过合法、技术与财务可行性，再比较不同利用方式的价值。题干只给规划许可，缺少租售价、建设成本等数据，C 仅是资料答案。",
+    "source": "《房地产6作业详情》 2-3 题。"
+  },
+  {
+    "id": "single-8",
+    "type": "single",
+    "number": 8,
+    "question": "房地产的基本存在形态在理论上只有（ ）。",
+    "options": {
+      "A": "土地、建筑物、房地",
+      "B": "土地、建筑物",
+      "C": "建筑物、房地",
+      "D": "土地、建筑物、房地 、权益"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，土地、建筑物、房地。",
+    "explanation": "可单独考察土地、建筑物，也可把两者作为房地整体考察。\n\n土地形态只考察土地权益，建筑物形态单独考察建筑物，房地形态将土地和地上建筑物作为整体；权益是评估中必须明确的内容，不是此题列示的第四种实物形态。",
+    "source": "《房地产6作业详情》 2-4 题。"
+  },
+  {
+    "id": "single-9",
+    "type": "single",
+    "number": 9,
+    "question": "甲、乙、丙三宗土地的单价分别 960 元 /m2 、 860 元 /m2 、 800 元 /m2 ，建筑容积率分别为 5.5 、 5 、 4.5 ，若 三宗土地的其他条件相同，明智的购买者会选择 ( ) 。",
+    "options": {
+      "A": "甲土地",
+      "B": "乙土地",
+      "C": "丙土地",
+      "D": "甲、乙、丙三宗土地任选其一"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，比较楼面地价，乙地 860/5=172 元/建筑 m²。",
+    "explanation": "统一为每平方米建筑面积承担的地价：甲约 174.55、乙 172、丙约 177.78 元，乙最低。\n\n甲：960÷5.5≈174.55；乙：860÷5＝172；丙：800÷4.5≈177.78，单位都是元/建筑 m²。其他条件相同时，乙的每建筑平方米土地成本最低。",
+    "source": "《房地产5作业详情》 3-1 题。"
+  },
+  {
+    "id": "single-10",
+    "type": "single",
+    "number": 10,
+    "question": "在影响房地产价格的因素中， “ 城市化 ” 属于 ( ) 。",
+    "options": {
+      "A": "社会因素",
+      "B": "物价变动",
+      "C": "环境因素",
+      "D": "行政因素"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，社会因素。",
+    "explanation": "城市化反映人口和社会结构变化，按课程分类属于社会因素。\n\n先识别变化内容：城市化主要体现城市人口、社会组织和生活方式变化，课程将其归为社会因素。物价本身则是另一类经济指标。",
+    "source": "《房地产5作业详情》 3-2 题。"
+  },
+  {
+    "id": "single-11",
+    "type": "single",
+    "number": 11,
+    "question": "某宗土地的规划容积率为 3，可兴建 6000 m² 的商住楼，经评估总地价为 20 万元，该宗土地的单价为（ ）元/m²。",
+    "options": {
+      "A": "100",
+      "B": "300",
+      "C": "600",
+      "D": "900"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，土地面积 6000/3=2000 m²，单价 200000/2000=100 元/m²。",
+    "explanation": "容积率＝建筑面积÷土地面积，先反求土地面积，再用土地总价÷土地面积。\n\n由容积率＝建筑面积/土地面积，土地面积＝6000/3＝2000 m²。20 万元＝200000 元，土地单价＝200000/2000＝100 元/土地 m²。",
+    "source": "《房地产5作业详情》 3-3 题。"
+  },
+  {
+    "id": "single-12",
+    "type": "single",
+    "number": 12,
+    "question": "下列一定可以增加房地产价格的因素有 ( ) 。",
+    "options": {
+      "A": "修了一条铁路",
+      "B": "人口密度增加",
+      "C": "房地产投机",
+      "D": "绿化率增加了"
+    },
+    "answer": [
+      "D"
+    ],
+    "answerNote": "PDF 答 D，绿化率增加；题干缺少其他具体条件，“一定”过于绝对。",
+    "explanation": "绿化改善通常有利于价格，但还受成本、市场和其他条件影响，“一定增加”不能无条件成立。\n\n铁路可能改善交通也可能产生噪声；人口密度及投机影响也受情境制约。绿化通常改善环境，但题目用“一定”过于绝对，所以注明 PDF 选 D 的范围。",
+    "source": "《房地产5作业详情》 3-4 题。"
+  },
+  {
+    "id": "single-13",
+    "type": "single",
+    "number": 13,
+    "question": "下列影响房地产价格的因素中，不属于经济因素的是 ( ) 。",
+    "options": {
+      "A": "房地产投机",
+      "B": "物价变动",
+      "C": "财政收支状况",
+      "D": "居民收入水平"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，房地产投机。",
+    "explanation": "PDF 将投机排除在此题经济因素之外；物价、财政收支和居民收入属于所列经济因素。\n\n根据本套资料，物价、财政收支和居民收入归为经济因素，投机按本题归入其他分类。不同教材分类可能不同，考试先看老师所用分类表。",
+    "source": "《房地产5作业详情》 3-5 题。"
+  },
+  {
+    "id": "single-14",
+    "type": "single",
+    "number": 14,
+    "question": "目前各地区的经济适用房所采用的价格应属 ( ) 。",
+    "options": {
+      "A": "市场调节价",
+      "B": "政府指导价",
+      "C": "政府定价",
+      "D": "政府规定的最低限价"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，政府指导价，按本题资料记忆。",
+    "explanation": "此题按课程资料将经济适用房价格列为政府指导价；这是题目口径。\n\n本题依据课程将其归为政府指导价；选项区别在于价格由市场自主形成、政府规定指导范围或政府直接定价。不同地区与时期规定应按题设。",
+    "source": "《房地产5作业详情》 3-6 题。"
+  },
+  {
+    "id": "single-15",
+    "type": "single",
+    "number": 15,
+    "question": "某估价事务所在 2025 年 8 月 22 日至 9 月 22 日评估了一宗房地产于 4 月 22 日的价格，之后，有关方面对于估价 结果有异议，现在假设要求你重新估价以证明估价结果是否真实，则重新估价的估价时点应为 ( ) 。",
+    "options": {
+      "A": "重新估价的作业期",
+      "B": "现在",
+      "C": "2025 年 4 月 22 日",
+      "D": "要求重新估价的委托方指定日期"
+    },
+    "answer": [
+      "C"
+    ],
+    "answerNote": "C，仍为 2025 年 4 月 22 日。",
+    "explanation": "复核原估价是否合理，应回到原报告所确定的价值时点，而非重新估价的工作日。\n\n先找被复核的价格属于哪一天：2025 年 4 月 22 日。8—9 月是原估价作业期间；复核要检验当时报告对同一价值时点的判断。",
+    "source": "《房地产4作业详情》 4-1 题。"
+  },
+  {
+    "id": "single-16",
+    "type": "single",
+    "number": 16,
+    "question": "房地产评估的特殊原则是 ( ) 。",
+    "options": {
+      "A": "合法原则",
+      "B": "最高最佳利用原则",
+      "C": "谨慎原则",
+      "D": "替代原则"
+    },
+    "answer": [
+      "C"
+    ],
+    "answerNote": "C，谨慎原则，按 PDF 分类。",
+    "explanation": "PDF 按课程分类将谨慎原则列为特殊原则；不同教材分类可能不同。\n\n这是一道教材分类记忆题：PDF 将谨慎原则列为特殊原则，其他选项也可能作为一般估价原则出现。分类不宜脱离老师的章节体系。",
+    "source": "《房地产4作业详情》 4-2 题。"
+  },
+  {
+    "id": "single-17",
+    "type": "single",
+    "number": 17,
+    "question": "房地产价格虽然受许多复杂多变的因素影响，但观察其形成和运动过程，仍有基本性规律，不以个别人的 主观意志为转移。所以，估价人员对房地产的估价要做到 ( ) 。",
+    "options": {
+      "A": "客观",
+      "B": "公正",
+      "C": "科学",
+      "D": "合理"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，估价要客观。",
+    "explanation": "价格有客观形成规律，估价应依据事实和市场资料，不以个人主观意愿决定。\n\n“不以主观意志为转移”对应客观性：收集真实市场证据、合理分析，不能为了满足委托方预期随意设定价格。",
+    "source": "《房地产4作业详情》 4-3 题。"
+  },
+  {
+    "id": "single-18",
+    "type": "single",
+    "number": 18,
+    "question": "当评估对象已做了某种使用时，且现状房地产价值大于新建房地产的价值减去拆除现有建筑物的费用及建 造新建筑物的费用之后的余额，则该评估前提为 ( ) 。",
+    "options": {
+      "A": "保持现状",
+      "B": "装修改造",
+      "C": "重新利用",
+      "D": "转换用途"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，保持现状。",
+    "explanation": "比较现状价值与拆建后的净价值；前者更高时，以保持现状为该题的利用前提。\n\n按题目给出的比较，现状价值大于拆除重建后的净价值，因此保持现状较优。若改造、转换用途等其他方案可行，还应依题设比较。",
+    "source": "《房地产4作业详情》 4-4 题。"
+  },
+  {
+    "id": "single-19",
+    "type": "single",
+    "number": 19,
+    "question": "比较法的理论基础是 ( ) 。",
+    "options": {
+      "A": "竞争原理",
+      "B": "替代原理",
+      "C": "均衡原理",
+      "D": "预期原理"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，替代原理。",
+    "explanation": "理性买方通常会比较可替代对象，因此可由类似成交实例推求对象价格。\n\n买者面对可相互替代的类似房地产会比较价格，因此同等条件下价格应受到替代品约束。比较法选取可比实例后，仍必须修正各项差异。",
+    "source": "《房地产2作业详情》 5-1 题。"
+  },
+  {
+    "id": "single-20",
+    "type": "single",
+    "number": 20,
+    "question": "运用比较法进行评估，首先要搜集大量的交易实例，针对估价对象的实际情况，从 中选取至少 ( ) 个符 合条件的可比实例。",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，至少 3 个，按本题资料。",
+    "explanation": "按 PDF 的题目口径至少选择 3 个可比实例，再分别修正并综合。\n\n从交易实例中选择不少于 3 个符合条件的可比实例，再统一基础、逐项修正并综合结果。案例数量不是唯一条件，真实性和可比性也很重要。",
+    "source": "《房地产2作业详情》 5-2 题。"
+  },
+  {
+    "id": "single-21",
+    "type": "single",
+    "number": 21,
+    "question": "在市场法评估中，需对所选择可比实例的实际交易价格进行房地产状况调整。房地产状况调整具体包括 ( ) 。",
+    "options": {
+      "A": "实物、区位和权益",
+      "B": "实物、时间和权益",
+      "C": "实物、区位和市场",
+      "D": "市场、面积内涵和权益"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，实物、区位、权益。",
+    "explanation": "房地产状况由实物、区位和权益三方面构成；时间调整属于另一环节。\n\n区位看位置与环境，实物看面积、结构等，权益看产权和剩余期限。市场价格随时间变化属于日期调整，双方特殊交易动机属于交易情况调整。",
+    "source": "《房地产2作业详情》 5-3 题。"
+  },
+  {
+    "id": "single-22",
+    "type": "single",
+    "number": 22,
+    "question": "下列房地产中，哪一项存在替代关系 ?( )",
+    "options": {
+      "A": "经济适用房和高级别墅",
+      "B": "住宅与其配套的商业房地产",
+      "C": "宾馆与写字楼",
+      "D": "大城市郊区的住宅与高速公路收费"
+    },
+    "answer": [
+      "C"
+    ],
+    "answerNote": "PDF 答 C，宾馆与写字楼；能否替代要看同一需求和用途转换条件。",
+    "explanation": "PDF 选 C，但宾馆与写字楼能否替代取决于用途转换、合法性和同一需求；仅凭名称无法普遍确定。\n\n替代关系取决于能否满足相同或相近的需求，并受用途是否合法、转换成本等限制；仅凭“宾馆、写字楼”两个名称不能无条件下结论。",
+    "source": "《房地产2作业详情》 5-4 题。"
+  },
+  {
+    "id": "single-23",
+    "type": "single",
+    "number": 23,
+    "question": "市场法中经过交易日期修正后，可比实例的价格就变成了 ( ) 。",
+    "options": {
+      "A": "评估对象的价格",
+      "B": "评估时点的价格",
+      "C": "正常价格",
+      "D": "与评估对象的房地产状况相同的价格"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，估价时点的价格。",
+    "explanation": "交易日期修正把实例从成交时的市场水平调整到估价时点，其他差异仍需另调。\n\n成交日期与价值时点不同时，用市场价格变化把案例价格移动到目标日期。调整后仍保留案例自身状况，房地产状况差异还要再调整。",
+    "source": "《房地产2作业详情》 5-5 题。"
+  },
+  {
+    "id": "single-24",
+    "type": "single",
+    "number": 24,
+    "question": "在市场法评估中，可比实例在选择时，要求选择与评估对象类似的房地产，下列哪项不是 “ 类似 ” 方面要考 虑的 ( ) 。",
+    "options": {
+      "A": "区域和规模",
+      "B": "其中居住的人口数量",
+      "C": "用途和建筑结构",
+      "D": "档次和权益性质"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，其中居住的人口数量。",
+    "explanation": "挑选实例主要比较区位、用途、规模、结构和权益等；居住人口数量不是题列的直接相似性标准。\n\n选案例看用途、区位、规模、权益等对价值有影响的可比因素。题中居住人数通常是使用者特点，不是本题直接列举的房地产相似条件。",
+    "source": "《房地产2作业详情》 5-6 题。"
+  },
+  {
+    "id": "single-25",
+    "type": "single",
+    "number": 25,
+    "question": "有一空置写字楼，目前不仅无收益，而且要缴纳房产税等，其收益价格估算中收益可采用（ ）。",
+    "options": {
+      "A": "类似写字楼的客观收益",
+      "B": "市场比较法",
+      "C": "该写字楼的实际收益",
+      "D": "无法估算"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，类似写字楼的客观收益。",
+    "explanation": "空置不代表正常收益为零，应参考类似房地产在正常经营条件下的客观收益。\n\n空置可能属于暂时现象。估计正常市场价值时，可参考类似物业的正常租金、空置率和运营费；若题目要求反映特殊租约或长期空置，则另行分析。",
+    "source": "《房地产3作业详情》 6-1 题。"
+  },
+  {
+    "id": "single-26",
+    "type": "single",
+    "number": 26,
+    "question": "评估房地产价格时，选取的资本化率越高，评估出的价格会（ ）。",
+    "options": {
+      "A": "越低",
+      "B": "越高",
+      "C": "不变",
+      "D": "符合客观实际"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，价格降低。",
+    "explanation": "年净收益固定时，简化公式 V＝净收益÷资本化率；分母变大，价格下降。\n\n在 A 固定的简化公式 V＝A/R 中，R 越大，分母越大，V 越小。例如 A＝10 万元，R 分别 5%、10%，价格分别为 200 万、100 万元。",
+    "source": "《房地产3作业详情》 6-3 题。"
+  },
+  {
+    "id": "single-27",
+    "type": "single",
+    "number": 27,
+    "question": "采用安全利率加风险调整值法确定报酬率的基本公式为（ ）。",
+    "options": {
+      "A": "报酬率 = 安全利率 + 投资风险补偿 - 投资带来的优惠",
+      "B": "报酬率 = 安全利率 + 投资风险补偿 + 管理负担补偿 — 投资带来的优惠",
+      "C": "报酬率 = 安全利率 + 投资风险补偿 + 管理负担补偿 + 通货膨胀补偿 — 投资带来的优惠",
+      "D": "报酬率 = 安全利率 + 投资风险补偿 + 管理负担补偿 + 通货膨胀补偿 + 缺乏流动性补偿 — 投资带来的优惠"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "PDF 答 B，安全利率＋风险补偿＋管理负担补偿－投资优惠。",
+    "explanation": "在安全利率基础上按题目加计风险和管理负担补偿，再减去投资优惠。\n\n从安全利率出发，风险越大通常要求更多补偿；题目还列管理负担补偿与投资优惠，按给定加减号列式，不要把所有项目都直接相加。",
+    "source": "《房地产3作业详情》 6-4 题。"
+  },
+  {
+    "id": "single-28",
+    "type": "single",
+    "number": 28,
+    "question": "用收益法评估某宗房地产的价格时，除有租约限制的以外，应选取（ ）净收益作为估价依据。",
+    "options": {
+      "A": "类似房地产的客观",
+      "B": "类似房地产的实际",
+      "C": "类似房地产的最高",
+      "D": "类似房地产的最低"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，类似房地产的客观净收益。",
+    "explanation": "收益法通常估计正常、可持续的客观净收益；有效租约等限制应单独考虑。\n\n市场价值通常反映正常经营能力，故先估计客观净收益。现有租约若依法约束出租收入，则租约期内可能需要使用合同租金并分段计算。",
+    "source": "《房地产3作业详情》 6-5 题。"
+  },
+  {
+    "id": "single-29",
+    "type": "single",
+    "number": 29,
+    "question": "基于租赁收入测算净收益的基本公式（ ）。",
+    "options": {
+      "A": "净收益 = 潜在毛租金收入 - 空置和收租损失 - 运营费用",
+      "B": "净收益 = 潜在毛租金毛收入 - 运营费用",
+      "C": "净收益 = 有效毛收入 - 运营费用",
+      "D": "净收益 = 有效毛收入 + 其他收入 - 运营费用"
+    },
+    "answer": [
+      "C"
+    ],
+    "answerNote": "C，有效毛收入－运营费用。",
+    "explanation": "先求考虑空置等损失后的有效毛收入，再扣除正常运营费用。\n\n潜在毛收入先扣空置、租金损失等得到有效毛收入；再减正常运营费用，得到净收益。注意还本付息不是通常的房地产运营费用。\n\n原题为单选，PDF 给出的答案是 C。如果没有其他收入，A 展开后也可能等于 C，题目条件不足以排除 A。",
+    "source": "《房地产3作业详情》 6-6 题。"
+  },
+  {
+    "id": "single-30",
+    "type": "single",
+    "number": 30,
+    "question": "某土地使用权的有限期为 40 年，已使用 20 年，新建的房屋的耐用年数为 50 年，则房屋剩余的所有权年限 为：（ ）。",
+    "options": {
+      "A": "50 年",
+      "B": "无限期",
+      "C": "20 年",
+      "D": "4 年"
+    },
+    "answer": [
+      "C"
+    ],
+    "answerNote": "PDF 答 C，20 年；题目写“所有权年限”，应与土地使用权剩余年限区分。",
+    "explanation": "40 年土地使用权已用 20 年，剩 20 年；PDF 将其作为答案，但题称房屋所有权年限，概念不严谨。\n\n土地剩余年限＝40−20＝20 年。PDF 直接选 20 年，但“房屋所有权年限”与土地使用权期限并非同一概念，题目表述需要老师澄清。",
+    "source": "《房地产8作业详情》 7-1 题。"
+  },
+  {
+    "id": "single-31",
+    "type": "single",
+    "number": 31,
+    "question": "“ 开发利润 ” 与 “ 土地取得成本 + 开发成本 ” 的比值称为（ ）。",
+    "options": {
+      "A": "直接成本利润率",
+      "B": "投资利润率",
+      "C": "成本利润率",
+      "D": "销售利润率"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，直接成本利润率。",
+    "explanation": "分母只包含土地取得成本与开发成本，因此是直接成本利润率。\n\n开发利润率＝开发利润/(土地取得成本＋开发成本)。若分母变成售价、全部成本等，名称及利润率均会变化，不能直接套同一个百分比。",
+    "source": "《房地产8作业详情》 7-2 题。"
+  },
+  {
+    "id": "single-32",
+    "type": "single",
+    "number": 32,
+    "question": "某办公楼建造期 3 年，在建成 10 年后改变了用途，同时补办土地使用权出让（年限 50 年），建筑物的经济 寿命为 45 年，则该建筑物的折旧年限是（ ）。",
+    "options": {
+      "A": "35 年",
+      "B": "45 年",
+      "C": "48 年",
+      "D": "50 年"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，按题目采用较短的 45 年。",
+    "explanation": "PDF 比较 50 年土地年限与 45 年建筑经济寿命，采用较短的 45 年；具体题目还需区分总寿命与剩余寿命。\n\n本题 PDF 取建筑经济寿命 45 年与所给土地使用年限 50 年中较短者。建成已 10 年与土地年限起算点可能影响剩余年限，需分清题目问总年限还是剩余年限。",
+    "source": "《房地产8作业详情》 7-3 题。"
+  },
+  {
+    "id": "single-33",
+    "type": "single",
+    "number": 33,
+    "question": "土地取得成本是取得（ ）所需的费用、税金等。",
+    "options": {
+      "A": "土地所有权",
+      "B": "土地转让权",
+      "C": "土地经营权",
+      "D": "开发土地使用权"
+    },
+    "answer": [
+      "D"
+    ],
+    "answerNote": "D，开发土地使用权。",
+    "explanation": "此题将取得开发用土地使用权的费用和税费作为土地取得成本。\n\n土地取得成本针对取得开发用土地使用权，包括题目规定的土地价款及相关税费；建安及开发建设支出应按题设另列。",
+    "source": "《房地产8作业详情》 7-4 题。"
+  },
+  {
+    "id": "single-34",
+    "type": "single",
+    "number": 34,
+    "question": "从卖方的角度看，成本法的理论基础是（ ）。",
+    "options": {
+      "A": "销售状况价值论",
+      "B": "市场供求价值论",
+      "C": "生产费用价值论",
+      "D": "经济花费价值论"
+    },
+    "answer": [
+      "C"
+    ],
+    "answerNote": "C，生产费用价值论。",
+    "explanation": "成本法从卖方视角考虑生产或重新购建所需费用及合理回报。\n\n卖方角度考虑取得土地、建设和经营所需成本及合理回报；评估时应使用价值时点的合理成本，不能机械等同历史实际花费。",
+    "source": "《房地产8作业详情》 7-5 题。"
+  },
+  {
+    "id": "single-35",
+    "type": "single",
+    "number": 35,
+    "question": "估价上的折旧是各种原因所造成的价值损失，是建筑物在价值时点时的（ ）的 差额，扣除折旧即是 减价修正。",
+    "options": {
+      "A": "市场价值与其重新购建价格之间",
+      "B": "重新购建价格与总额价格之间",
+      "C": "市场价值与总额价格之间",
+      "D": "重新购建价格与总体价值损失之间"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "A，重新购建价格与市场价值的差额。",
+    "explanation": "先确定估价时点的重新购建价格，再减去建筑物现值，差额为累计折旧。\n\n重新购建价格是价值时点重新建造同类建筑物的价格；建筑物现值反映折旧后价值。二者相减得到该时点的累计价值损失。",
+    "source": "《房地产8作业详情》 7-6 题。"
+  },
+  {
+    "id": "single-36",
+    "type": "single",
+    "number": 36,
+    "question": "当估价对象具有潜在的开发价值时，（ ）几乎是唯一实用的估价方法。",
+    "options": {
+      "A": "成本法",
+      "B": "假设开发法",
+      "C": "市场法",
+      "D": "基准地价修正法"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，假设开发法。",
+    "explanation": "先预测开发完成后的价值，再扣除尚需投入和相关费用，倒推待开发对象价值。\n\n对尚待开发的地块或在建工程，先估计合理开发完成后的价值，再扣尚需发生的支出、税费等，倒推出现状价值；适用性仍取决于资料和题目条件。",
+    "source": "《房地产作业作答》 8/9-1 题。"
+  },
+  {
+    "id": "single-37",
+    "type": "single",
+    "number": 37,
+    "question": "基准地价修正法估价中的期日修正一般根据（ ）。",
+    "options": {
+      "A": "地价指数的变动频率",
+      "B": "地价指数的变动幅度",
+      "C": "地价的变动幅度",
+      "D": "房价指数的变动幅度"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "B，地价指数的变动幅度。",
+    "explanation": "期日修正用地价指数反映基准日期到估价时点的市场变化。\n\n基准地价和估价时点不一致时，用相应日期的地价指数作调整。按定基指数表达时，一般使用估价时点指数÷基准日指数。",
+    "source": "《房地产作业作答》 8/9-2 题。"
+  },
+  {
+    "id": "single-38",
+    "type": "single",
+    "number": 38,
+    "question": "评估某城市商业街道两侧的土地价格，最适合选择的估价方法是（ ）。",
+    "options": {
+      "A": "市场法",
+      "B": "收益法",
+      "C": "假设开发法",
+      "D": "路线价法"
+    },
+    "answer": [
+      "D"
+    ],
+    "answerNote": "D，路线价法。",
+    "explanation": "路线价法以临街路线价为基础，再按宗地深度等条件修正，适合街道两侧土地。\n\n商业街临街土地常受临街路线与进深影响。路线价法先确定临街标准地的价格，再按深度等因素修正具体宗地。",
+    "source": "《房地产作业作答》 8/9-3 题。"
+  },
+  {
+    "id": "single-39",
+    "type": "single",
+    "number": 39,
+    "question": "假设开发法的理论依据是（ ）。",
+    "options": {
+      "A": "替代原理",
+      "B": "生产费用价值论",
+      "C": "预期原理",
+      "D": "均衡原理"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "PDF 答 B；题目与答案存疑，通常理解为预期原理，宜按课程口径核实。",
+    "explanation": "PDF 本题选生产费用价值论，但第 7 题又判该说法错误；开发法通常依据预期收益，请以老师课程口径核实。\n\n假设开发法通过未来开发后的收益或价值倒推待开发房地产价值，通常联系预期原理。本套 PDF 另一题对此持相反判断，存在资料内部冲突。",
+    "source": "《房地产作业作答》 8/9-4 题。"
+  },
+  {
+    "id": "multiple-1",
+    "type": "multiple",
+    "number": 1,
+    "question": "房地产估价的基本要素主要包括 ( ) 。",
+    "options": {
+      "A": "主体和客体",
+      "B": "程序、方法",
+      "C": "目的、原则",
+      "D": "时点"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerNote": "ABCD，主体和客体、程序和方法、目的和原则、时点。",
+    "explanation": "一次估价必须明确谁评估、评估什么、为何评、何时评以及依据的原则和方法。\n\n主体回答“谁评”，客体回答“评什么”；目的、时点决定估价任务；原则、方法、程序约束如何完成估价。因此四组都涉及一次完整估价。",
+    "source": "《房地产7作业详情》 1-5 题。"
+  },
+  {
+    "id": "multiple-2",
+    "type": "multiple",
+    "number": 2,
+    "question": "土地使用权出让的方式有 ( ) 。",
+    "options": {
+      "A": "招标",
+      "B": "挂牌",
+      "C": "拍卖",
+      "D": "协议"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerNote": "ABCD，招标、挂牌、拍卖、协议。",
+    "explanation": "PDF 将招标、挂牌、拍卖、协议均列为出让方式；具体适用条件依题设。\n\n招标、拍卖和挂牌属于公开竞争方式；协议是通过协商确定出让条件。具体地块是否允许协议出让，应根据题目所设条件判断。",
+    "source": "《房地产6作业详情》 2-5 题。"
+  },
+  {
+    "id": "multiple-3",
+    "type": "multiple",
+    "number": 3,
+    "question": "在下列情形中，通常会引起房地产价格降低的有 ( ) 。",
+    "options": {
+      "A": "农用地改为非农建设用地",
+      "B": "住宅区内道路禁止货车通行",
+      "C": "在写字楼旁新建大型游乐场",
+      "D": "常常遭受洪水威胁"
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "answerNote": "CD，大型游乐场带来干扰、经常受洪水威胁。",
+    "explanation": "大型游乐场可能产生噪声等干扰，洪水风险提高使用和损失成本，通常不利于价格。\n\n看不利影响：大型游乐场可能产生噪声、人流和交通干扰；洪水威胁提高风险与使用成本。其余选项应结合距设施远近和使用需求判断。",
+    "source": "《房地产5作业详情》 3-7 题。"
+  },
+  {
+    "id": "multiple-4",
+    "type": "multiple",
+    "number": 4,
+    "question": "以下 ( ) 是基准地价的主要特征。",
+    "options": {
+      "A": "标准性",
+      "B": "权威性",
+      "C": "平均性",
+      "D": "区域性"
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "answerNote": "CD，平均性、区域性。",
+    "explanation": "基准地价反映一定区域、一定条件下的平均水平，不能直接代表每宗地价格。\n\n区域性指针对一定地段或区域；平均性指在设定用途、年期等条件下的平均价格。个别宗地条件不同，仍需进行修正。",
+    "source": "《房地产5作业详情》 3-8 题。"
+  },
+  {
+    "id": "multiple-5",
+    "type": "multiple",
+    "number": 5,
+    "question": "房地产价格与房地产的需求的关系是 ( ) 。",
+    "options": {
+      "A": "房地产价格与房地产的需求正相关",
+      "B": "房地产价格与房地产的需求负相关",
+      "C": "供给一定的情况下，需求增加，则价格上升",
+      "D": "供给一定的情况下，需求增加，则价格下降"
+    },
+    "answer": [
+      "A",
+      "C"
+    ],
+    "answerNote": "PDF 答 AC；注意区分：需求增加（需求曲线右移）可推高价格，而价格上涨通常使需求量减少。题中“正相关”表述含糊。",
+    "explanation": "供给不变时需求曲线右移可推高价格；沿既定需求曲线，价格与需求量通常反向变化。\n\n应区分需求曲线移动和沿曲线移动：供给不变、需求增加可能推高均衡价格；其他条件不变时，价格上涨通常使需求量减少。原题答案 AC 的“正相关”用语不够严谨。",
+    "source": "《房地产5作业详情》 3-9 题。"
+  },
+  {
+    "id": "multiple-6",
+    "type": "multiple",
+    "number": 6,
+    "question": "( ) 是一组与政府对价格管制或干预的程度有关的价格。",
+    "options": {
+      "A": "市场调节价",
+      "B": "政府指导价",
+      "C": "政府定价",
+      "D": "评估价格"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answerNote": "ABC，市场调节价、政府指导价、政府定价。",
+    "explanation": "分类依据是政府对价格形成的干预程度：市场调节、政府指导和政府定价。\n\n区分形成方式：市场调节价主要由市场形成；政府指导价由政府限定指导范围；政府定价则由政府直接制定。三个名称反映干预程度不同。",
+    "source": "《房地产5作业详情》 3-10 题。"
+  },
+  {
+    "id": "multiple-7",
+    "type": "multiple",
+    "number": 7,
+    "question": "下面 ( ) 是房地产估价的原则。",
+    "options": {
+      "A": "合法原则",
+      "B": "最高最佳利用原则",
+      "C": "估价时点原则",
+      "D": "谨慎原则"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerNote": "ABCD。",
+    "explanation": "四项均为 PDF 所列估价原则；分别约束合法性、利用方式、价值时点及风险判断。\n\n本题按 PDF 选四项。分别理解为以合法状态为基础、考虑合理利用、对应价值时点及适用谨慎判断，具体名称以选项为准。",
+    "source": "《房地产4作业详情》 4-5 题。"
+  },
+  {
+    "id": "multiple-8",
+    "type": "multiple",
+    "number": 8,
+    "question": "合法权益应包括 ( ) 等方面。",
+    "options": {
+      "A": "合法交易",
+      "B": "合法产权",
+      "C": "合法使用",
+      "D": "合法处分"
+    },
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "answerNote": "BCD，合法产权、使用、处分。",
+    "explanation": "合法权益考察产权、使用和处分等权利是否合法；PDF 将这三项列为答案。\n\n合法产权关注权利归属，合法使用关注用途和使用方式，合法处分关注转让、抵押等权能。三个方面都必须依法认定。",
+    "source": "《房地产4作业详情》 4-6 题。"
+  },
+  {
+    "id": "multiple-9",
+    "type": "multiple",
+    "number": 9,
+    "question": "房地产状况修正包括 ( ) 。",
+    "options": {
+      "A": "区位状况",
+      "B": "权益状况",
+      "C": "实物状况",
+      "D": "双方的协议状况"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answerNote": "ABC，区位、权益、实物。",
+    "explanation": "区位、权益、实物是房地产状况；交易双方的协议属于交易情况，另行处理。\n\n状况修正围绕房地产本身：位置与环境为区位，产权与期限为权益，面积结构成新为实物；交易协议的特殊条件则另作交易情况修正。",
+    "source": "《房地产2作业详情》 5-8 题。"
+  },
+  {
+    "id": "judge-1",
+    "type": "judge",
+    "number": 1,
+    "question": "房地产估价是对房地产客观合理的价值的评估。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对。",
+    "explanation": "估价是对特定条件下价值的专业判断，并非简单记录某次成交价。\n\n“客观合理”是特定目的、时点和条件下的专业判断，不保证与某一笔交易成交价完全相同。",
+    "source": "《房地产7作业详情》 1-6 题。"
+  },
+  {
+    "id": "judge-2",
+    "type": "judge",
+    "number": 2,
+    "question": "房地产评估中可以同时选择多个假设。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对，假设之间要明确且相容。",
+    "explanation": "不同假设可用于不同估价情景，但应分别说明前提和结果，避免相互矛盾。\n\n可以为不同情景分别设定假设，但每一情景内部应自洽，并说明假设改变可能怎样影响结果。",
+    "source": "《房地产7作业详情》 1-7 题。"
+  },
+  {
+    "id": "judge-3",
+    "type": "judge",
+    "number": 3,
+    "question": "房地产由于不可移动，在交易中可以转移的不是其实物，而是其所有权、使用权或其他权益。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对，房地产实物具有不可移动性。",
+    "explanation": "土地与房屋不能随交易移动，交易中转移的是所有权、使用权等权益。\n\n房屋及土地位置固定，买卖通常改变权利归属而不是搬走不动产；因此需要明确交易的具体权益。",
+    "source": "《房地产6作业详情》 2-6 题。"
+  },
+  {
+    "id": "judge-4",
+    "type": "judge",
+    "number": 4,
+    "question": "房地产估价的三种基本方法是成本法、收益法、假设开发法。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "PDF 标对。常见基本估价方法还包括比较法，本题列举有争议。",
+    "explanation": "PDF 判对，但比较法也是重要基本方法；仅列成本、收益和假设开发作为三种基本方法的说法有争议。\n\n成本法和收益法是重要方法，比较法同样属于常用基本方法；本题把假设开发法列入“三种”并被 PDF 判对，分类应按课程核实。",
+    "source": "《房地产5作业详情》 3-11 题。"
+  },
+  {
+    "id": "judge-5",
+    "type": "judge",
+    "number": 5,
+    "question": "房地产投机行为对房地产价格会产生相当的影响，它必然会引起房地产价格的上涨。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "错，“必然”不成立。",
+    "explanation": "投机对价格的影响取决于方向与市场条件，不能断定必然上涨。\n\n“必然”把可能的影响说成无条件结果。投机可能改变需求与预期，但具体方向、程度取决于行为和市场条件。",
+    "source": "《房地产5作业详情》 3-12 题。"
+  },
+  {
+    "id": "judge-6",
+    "type": "judge",
+    "number": 6,
+    "question": "同一房地产用不同的评估方法进行评估，得到的评估价格是相同的。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "错。",
+    "explanation": "不同方法的资料、假设和测算角度不同，结果可能有差异，需要综合分析。\n\n比较法从交易证据出发，收益法从未来净收益出发，成本法从合理成本出发；资料与假设不同，结果不必完全相同。",
+    "source": "《房地产5作业详情》 3-13 题。"
+  },
+  {
+    "id": "judge-7",
+    "type": "judge",
+    "number": 7,
+    "question": "人口密度过高会导致生活环境恶化，从而有可能降低房地产价格。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对，可能使生活环境恶化。",
+    "explanation": "密度过高可能带来拥挤、噪声和环境压力，从而影响价格。\n\n密度超过环境和设施承载能力时，拥挤、噪声或配套压力可能抵消区位便利，价格因此可能降低；这里是“可能”。",
+    "source": "《房地产5作业详情》 3-14 题。"
+  },
+  {
+    "id": "judge-8",
+    "type": "judge",
+    "number": 8,
+    "question": "土地的位置、面积、形状、地质属于影响土地价格的区位因素。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "错，面积、形状和地质属实物状况。",
+    "explanation": "位置属于区位；面积、形状和地质属于土地本身的实物状况。\n\n位置反映地处何处，属于区位；面积、形状、地质反映土地自身，属于实物。两类因素都可能影响价值。",
+    "source": "《房地产5作业详情》 3-15 题。"
+  },
+  {
+    "id": "judge-9",
+    "type": "judge",
+    "number": 9,
+    "question": "房地产的价值量大，交易时经常采取分期付款的方式，估价中为了便于比较，通常将分期付款的可比实 例成交价格折算为在其成交日期一次付清的数额。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对，先统一付款方式。",
+    "explanation": "分期款发生时间不同，先折现到成交日，才能与一次付款价格比较。\n\n假设折现率已知，分别把成交日之后各期款除以对应折现因子，再与成交日支付款相加，得到统一到成交日的等值价格。",
+    "source": "《房地产5作业详情》 3-16 题。"
+  },
+  {
+    "id": "judge-10",
+    "type": "judge",
+    "number": 10,
+    "question": "合法原则要求估价结果是在依法判定的估价对象状况下的价格或价值。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对。",
+    "explanation": "合法原则要求以依法判定的估价对象状况为基础，不把违法状况直接当作合法权益。\n\n例如建筑使用受规划许可和权利限制约束，应先核实合法用途、期限及范围，再以对应合法权益为估价基础。",
+    "source": "《房地产4作业详情》 4-7 题。"
+  },
+  {
+    "id": "judge-11",
+    "type": "judge",
+    "number": 11,
+    "question": "不同类型房地产，其性质和作用不尽相同，但遵循的估价原则和采用的估价方法相同。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "错，应结合对象和资料选择。",
+    "explanation": "估价原则可有共同要求，但方法要根据对象、估价目的和可获得资料选择。\n\n同样需要客观、合法等原则，但住宅可能具备丰富成交案例，特殊用途物业可能更适合其他方法；选用方法依资料和目的决定。",
+    "source": "《房地产4作业详情》 4-8 题。"
+  },
+  {
+    "id": "judge-12",
+    "type": "judge",
+    "number": 12,
+    "question": "所谓替代原则，就是要求房地产估价结果不得明显偏离与估价对象类似的房地产在同等条件下的正常价 格。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对。",
+    "explanation": "替代原则说明类似房地产存在相互替代，估价结果应参考同等条件下类似房地产的正常价格。\n\n同等条件下，类似房地产可相互替代，因此估价不应明显偏离类似房地产的正常价格；差异要先调整，不能直接照搬。",
+    "source": "《房地产4作业详情》 4-9 题。"
+  },
+  {
+    "id": "judge-13",
+    "type": "judge",
+    "number": 13,
+    "question": "丰富的交易案例是应用比较法的基础，否则比较法就成为无源之水。 ( )",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对。",
+    "explanation": "比较法需要真实可用的成交资料作为价格起点，再进行修正调整。\n\n交易资料既要数量充分，也要真实、近期且与对象可比。没有可靠案例，修正系数再完整也无法建立可靠的比较结果。",
+    "source": "《房地产2作业详情》 5-7 题。"
+  },
+  {
+    "id": "judge-14",
+    "type": "judge",
+    "number": 14,
+    "question": "在计算净收益时，潜在毛收入、有效毛收入、运营费用、净收益通常以年度计，并假设在年末发生。",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对，按题目简化假设。",
+    "explanation": "按年计量且假设年末发生，是本题采用的现金流时点简化约定。\n\n年末发生是便于计算普通年金的假设；若题目明确是月初、年初或某个指定时间，应改用相应时点折现。",
+    "source": "《房地产3作业详情》 6-7 题。"
+  },
+  {
+    "id": "judge-15",
+    "type": "judge",
+    "number": 15,
+    "question": "收益法中采用的报酬率，从理论上讲，应等于与获取净收益具有同等风险的资本的获利比率。（ ）",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对。",
+    "explanation": "报酬率反映相同风险水平下投资者要求的回报，用来折现未来净收益。\n\n风险相同的替代投资所要求的回报，是确定收益折现率的重要参照；不同风险不能机械使用同一个收益率。",
+    "source": "《房地产3作业详情》 6-8 题。"
+  },
+  {
+    "id": "judge-16",
+    "type": "judge",
+    "number": 16,
+    "question": "从理论上讲，同一个房地产开发项目得开发利润，采用不同的计算基数及其相对应的利润率来估算，所得 的结果不同。",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "错，正确换算后应一致。",
+    "explanation": "利润率和计算基数必须配套；同一利润用不同基数表示时，正确换算后金额应一致。\n\n例如售价 100、利润 20，则销售利润率 20%；若成本为 80，则成本利润率 25%。20%×100＝25%×80＝20，利润金额相同。",
+    "source": "《房地产8作业详情》 7-7 题。"
+  },
+  {
+    "id": "judge-17",
+    "type": "judge",
+    "number": 17,
+    "question": "就建筑物的重新购建价格而言，一般情况下，重建价值高于重置价格。 （ ）",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "PDF 标错；两者高低取决于具体技术与市场条件。",
+    "explanation": "PDF 判错；重建与重置分别对应原样复建和同等效用重置，具体成本取决于材料和技术条件。\n\n重建侧重原材料、结构和工艺的复制；重置侧重相同效用。原工艺是否稀缺、现代技术是否更便宜等都会影响二者高低，因此不能不加条件断言。",
+    "source": "《房地产8作业详情》 7-8 题。"
+  },
+  {
+    "id": "judge-18",
+    "type": "judge",
+    "number": 18,
+    "question": "考虑资金的时间价值方式有采用折现方式和采用计算利息的方式。（ ）",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "A"
+    ],
+    "answerNote": "对。",
+    "explanation": "折现把未来金额换算到现在；计息把当前投入换算到将来，两者都体现时间价值。\n\n折现公式 PV＝FV/(1+r)^n；计息公式 FV＝PV(1+r)^n。基准时点一致时，两种表达互为逆运算。",
+    "source": "《房地产作业作答》 8/9-5 题。"
+  },
+  {
+    "id": "judge-19",
+    "type": "judge",
+    "number": 19,
+    "question": "在运用基准地价法进行估价时，进行交易日期调整，是将基准地价在其价值时点的值，调整为基准日期的值。（ ）",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "错，应统一到估价时点。",
+    "explanation": "估价需要价值时点的价格，因此应把基准日期的地价调整到估价时点，而非反向。\n\n方向是基准日期→估价价值时点；若用定基指数，可按基准价格×估价时点指数/基准日期指数进行调整。",
+    "source": "《房地产作业作答》 8/9-6 题。"
+  },
+  {
+    "id": "judge-20",
+    "type": "judge",
+    "number": 20,
+    "question": "假设开发法是一种科学实用的估价方法，其理论依据与成本法相同，是生产费用价值论。（ ）",
+    "options": {
+      "A": "对",
+      "B": "错"
+    },
+    "answer": [
+      "B"
+    ],
+    "answerNote": "错，PDF 的本题答案与 8/9-4 存在冲突。",
+    "explanation": "开发法从未来开发价值倒推现值，成本法从成本及合理回报出发；PDF 此处判错，与第 4 题答案冲突。\n\n成本法与重新购建成本、合理费用和利润相关；假设开发法从未来开发完成价值倒推当前待开发对象价值。本套资料不同题的说法冲突，宜向老师核实。",
+    "source": "《房地产作业作答》 8/9-7 题。"
+  }
+]</script>
+<script>
+(()=>{'use strict';
+ const questions=JSON.parse(document.getElementById('question-data').textContent), byId=Object.fromEntries(questions.map(q=>[q.id,q]));
+ const storageKey='estate-review-quiz-v1'; let saved={answers:{},favorites:[]}, storageOK=true;
+ try{const raw=localStorage.getItem(storageKey);if(raw){const parsed=JSON.parse(raw);if(parsed&&typeof parsed==='object'){saved.answers=parsed.answers&&typeof parsed.answers==='object'?parsed.answers:{};saved.favorites=Array.isArray(parsed.favorites)?parsed.favorites:[]}}}catch(e){storageOK=false}
+ let mode='all',type='all',queue=[],index=0,selection=[],retry=false,toastTimer;
+ const $=id=>document.getElementById(id); const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function save(){try{localStorage.setItem(storageKey,JSON.stringify(saved));storageOK=true}catch(e){if(storageOK){storageOK=false;toast('浏览器无法保存记录，本次进度仅在当前页面有效')}}}
+ function toast(message){const t=$('toast');t.textContent=message;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+ function rebuild(shuffle=false){queue=questions.filter(q=>(type==='all'||q.type===type)&&(mode==='all'||(mode==='wrong'&&saved.answers[q.id]&&!saved.answers[q.id].correct)||(mode==='favorites'&&saved.favorites.includes(q.id)))).map(q=>q.id);if(shuffle)for(let i=queue.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]]}index=0;selection=[];retry=false;render()}
+ function stats(){const answers=Object.values(saved.answers).filter(x=>x&&typeof x.correct==='boolean');const wrong=answers.filter(x=>!x.correct).length;$('total').textContent=questions.length;$('done').textContent=answers.length;$('wrong').textContent=wrong;$('nav-all').textContent=questions.length;$('nav-wrong').textContent=wrong;$('nav-favorites').textContent=saved.favorites.filter(id=>byId[id]).length;document.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===mode);b.setAttribute('aria-pressed',String(b.dataset.mode===mode))});document.querySelectorAll('[data-type]').forEach(b=>{b.classList.toggle('active',b.dataset.type===type);b.setAttribute('aria-pressed',String(b.dataset.type===type))})}
+ function render(){stats();const root=$('quiz');if(!queue.length){const text=mode==='wrong'?'目前没有需要复习的错题':mode==='favorites'?'还没有收藏题目':'当前没有符合条件的题目';root.innerHTML=`<div class="empty"><div class="empty-icon">✳</div><h2>${text}</h2><p>${mode==='favorites'?'做题时点击右上角的星星即可收藏。':mode==='wrong'?'答错的题目会自动收集在这里。':'试试切换题型或练习模式。'}</p></div>`;return}
+  index=Math.max(0,Math.min(index,queue.length-1));const q=byId[queue[index]],record=!retry?saved.answers[q.id]:null,submitted=!!record,chosen=submitted?record.selected:selection,correct=submitted&&record.correct, labels={single:'单选题',multiple:'多选题',judge:'判断题'};
+  const options=Object.entries(q.options).map(([key,val])=>{const selected=chosen.includes(key),isCorrect=q.answer.includes(key);let cls=submitted?(isCorrect?'correct':selected?'incorrect':''):(selected?'selected':'');let mark=submitted?(isCorrect?'✓':selected?'×':''):'';return `<button class="option ${cls}" data-option="${key}" ${submitted?'disabled':''} aria-pressed="${selected}"><span class="option-key">${key}</span><span class="option-text">${esc(val)}</span><span class="option-mark">${mark}</span></button>`}).join('');
+  const result=submitted?`<div class="result ${correct?'':'bad'}" role="status"><div class="result-title">${correct?'✓ 回答正确':'↺ 再巩固一下'}</div><div class="answer-note"><b>参考答案：${esc(q.answer.join('、'))}</b>　${esc(q.answerNote)}</div><div class="explain-label">答案解析</div><div class="explain">${esc(q.explanation)}</div></div>`:'';
+  const action=submitted?`<button class="btn" id="retry">重新作答</button>`:`<button class="btn primary" id="submit" ${selection.length?'':'disabled'}>提交答案</button>`;
+  root.innerHTML=`<div class="progress-row"><span class="progress-label">当前进度 <strong>${index+1}</strong> / ${queue.length}</span><div class="progress-track" aria-hidden="true"><div class="progress-fill" style="width:${(index+1)/queue.length*100}%"></div></div><span>${Math.round((index+1)/queue.length*100)}%</span></div><div class="question-wrap"><div class="question-head"><span class="badge">${labels[q.type]}</span><span class="source">${esc(q.source||'课程复习资料')}</span><button class="favorite ${saved.favorites.includes(q.id)?'on':''}" id="favorite" aria-label="${saved.favorites.includes(q.id)?'取消收藏':'收藏本题'}" title="${saved.favorites.includes(q.id)?'取消收藏':'收藏本题'}">${saved.favorites.includes(q.id)?'★':'☆'}</button></div><h2 class="question">${esc(q.question)}</h2><p class="hint">${q.type==='multiple'?'本题有多个正确答案，选好后提交。':'选择一个你认为正确的答案。'}</p><div class="options">${options}</div>${result}<div class="actions"><button class="btn" id="previous" ${index===0?'disabled':''}>← 上一题</button><span class="spacer"></span>${action}<button class="btn ${submitted?'primary':''}" id="next" ${index===queue.length-1?'disabled':''}>下一题 →</button></div></div>`;
+  root.querySelectorAll('[data-option]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.option;if(q.type==='multiple'){selection=selection.includes(v)?selection.filter(x=>x!==v):[...selection,v].sort()}else selection=[v];render()}));
+  $('favorite').onclick=()=>{saved.favorites=saved.favorites.includes(q.id)?saved.favorites.filter(id=>id!==q.id):[...saved.favorites,q.id];save();render()};$('previous').onclick=()=>move(-1);$('next').onclick=()=>move(1);if($('retry'))$('retry').onclick=()=>{retry=true;selection=[];render()};if($('submit'))$('submit').onclick=submit;
+ }
+ function submit(){if(!selection.length||!queue.length)return;const q=byId[queue[index]],chosen=[...selection].sort(),correct=chosen.join('')===[...q.answer].sort().join('');saved.answers[q.id]={selected:chosen,correct};save();selection=[];retry=false;render()}
+ function move(delta){const next=index+delta;if(next<0||next>=queue.length)return;index=next;selection=[];retry=false;render();document.querySelector('.workspace').scrollIntoView({behavior:'smooth',block:'start'})}
+ document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;rebuild()});document.querySelectorAll('[data-type]').forEach(b=>b.onclick=()=>{type=b.dataset.type;rebuild()});$('shuffle').onclick=()=>{rebuild(true);toast('已打乱当前题目顺序')};$('reset').onclick=()=>{if(confirm('确定清除本机全部作答记录和收藏吗？此操作无法撤销。')){saved={answers:{},favorites:[]};save();rebuild();toast('本机记录已清除')}};
+ document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.target.closest('button'))return;const key=e.key.toUpperCase();if(/^[A-D]$/.test(key)){const b=document.querySelector(`[data-option="${key}"]`);if(b&&!b.disabled){e.preventDefault();b.click()}}else if(e.key==='Enter'){const b=$('submit');if(b&&!b.disabled)b.click()}else if(e.key==='ArrowRight'){e.preventDefault();move(1)}else if(e.key==='ArrowLeft'){e.preventDefault();move(-1)}});
+ rebuild();if(!storageOK)toast('浏览器无法读取本机记录');
+})();
+</script>
+</body>
+</html>
